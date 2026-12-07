@@ -1,0 +1,4 @@
+
+
+Vytvoøil bych databázi pro casino na dokumentaci výdìlkù, zákazníkù, dealerù, stolù,
+pøíchod/odchod.
